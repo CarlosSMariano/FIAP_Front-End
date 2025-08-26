@@ -1,0 +1,9 @@
+.header{
+    text-aling:center;
+    margin-bottom:20px;
+    color:var(--fontColor1);
+}
+
+.header:houver{
+    color:var(--bgColor2)
+}
